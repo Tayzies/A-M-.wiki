@@ -10,6 +10,8 @@ and i am taken, <3 with @Yumii-Szofi a girl who fell inlove with me..♡ i fell 
 i am bisexual, because sometimes i fell inlove with girls/womens, and boys/mens :P
 and i like drawing♡ on ibis paint, ^^
 
+#szofi -@Yumii-Szofi Kisser ! #NicorobinKisser!
+
 i like eating brocollis, any foods and snacks hehe :]
 I love My Pookies! and my gf<3
 
